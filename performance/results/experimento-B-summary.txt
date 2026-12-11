@@ -1,0 +1,12 @@
+Experimento experimento-B - GET /appointments/availability
+Usuários virtuais: 30 | Duração: 1m
+Requisições: 91718
+RPS: 1527.14
+Tempo médio: 19.31 ms
+Mediana: 4.69 ms
+p90: 79.77 ms
+p95: 84.89 ms
+p99: 93.34 ms
+Máximo: 191.03 ms
+Taxa de erros: 0.00 %
+Checks aprovados: 100.00 %

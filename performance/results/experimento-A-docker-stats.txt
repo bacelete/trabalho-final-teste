@@ -1,0 +1,11 @@
+﻿11:18:32 202.87% CPU | 305.9MiB / 1GiB RAM | 35 threads
+11:18:39 201.14% CPU | 307.6MiB / 1GiB RAM | 36 threads
+11:18:46 200.05% CPU | 308.6MiB / 1GiB RAM | 36 threads
+11:18:53 201.07% CPU | 309.9MiB / 1GiB RAM | 36 threads
+11:18:59 200.44% CPU | 310.2MiB / 1GiB RAM | 36 threads
+11:19:06 204.83% CPU | 311.1MiB / 1GiB RAM | 38 threads
+11:19:13 203.29% CPU | 311.6MiB / 1GiB RAM | 38 threads
+11:19:19 201.33% CPU | 312.1MiB / 1GiB RAM | 37 threads
+11:19:26 206.64% CPU | 313.5MiB / 1GiB RAM | 38 threads
+11:19:33 0.41% CPU | 310.9MiB / 1GiB RAM | 37 threads
+11:19:39 0.36% CPU | 310.9MiB / 1GiB RAM | 37 threads

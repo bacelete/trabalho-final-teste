@@ -1,0 +1,28 @@
+services:
+  api:
+    build: .
+    image: agendafacil:1.0.0
+    container_name: agendafacil-api
+    ports:
+      - "${API_PORT:-8080}:8080"
+    volumes:
+      - agendafacil-data:/app/data
+    deploy:
+      resources:
+        limits:
+          cpus: "2"
+          memory: 1g
+
+  k6:
+    image: grafana/k6
+    profiles: ["perf"]
+    working_dir: /scripts
+    volumes:
+      - ./performance:/scripts
+    environment:
+      BASE_URL: http://api:8080
+    depends_on:
+      - api
+
+volumes:
+  agendafacil-data:
