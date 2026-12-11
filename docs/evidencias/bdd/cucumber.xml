@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="1.746" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-11T14:22:22.595942400Z">
+<testcase classname="Cancelar agendamento" name="Cancelar agendamento ativo libera o horário" time="0.153">
+<system-out><![CDATA[
+Dado que existe um agendamento ativo do serviço "Corte de cabelo" daqui a 3 dias às "14:00"..passed
+E o horário de daqui a 3 dias às "14:00" não deve estar disponível para o serviço "Corte de cabelo"..passed
+Quando o cliente solicita o cancelamento desse agendamento..................passed
+Então o sistema deve responder com o status 200.............................passed
+E o agendamento deve estar com o status "CANCELLED".........................passed
+E o horário de daqui a 3 dias às "14:00" deve estar disponível para o serviço "Corte de cabelo"..passed
+E um novo cliente consegue agendar o serviço "Corte de cabelo" daqui a 3 dias às "14:00"..passed
+]]></system-out>
+</testcase>
+<testcase classname="Cancelar agendamento" name="Impedir o cancelamento de um agendamento já cancelado" time="0.066">
+<system-out><![CDATA[
+Dado que existe um agendamento cancelado do serviço "Barba" daqui a 3 dias às "09:00"..passed
+Quando o cliente solicita o cancelamento desse agendamento..................passed
+Então o sistema deve responder com o status 409.............................passed
+E o código de erro deve ser "APPOINTMENT_ALREADY_CANCELLED".................passed
+]]></system-out>
+</testcase>
+<testcase classname="Cancelar agendamento" name="Impedir o cancelamento de um agendamento inexistente" time="0.041">
+<system-out><![CDATA[
+Quando o cliente solicita o cancelamento do agendamento de código 9999......passed
+Então o sistema deve responder com o status 404.............................passed
+E o código de erro deve ser "NOT_FOUND".....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Consultar serviços disponíveis" name="Listar o catálogo de serviços com nome, descrição, preço e duração" time="0.042">
+<system-out><![CDATA[
+Quando o cliente consulta os serviços disponíveis...........................passed
+Então o sistema deve responder com o status 200.............................passed
+E a lista deve conter os serviços:..........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Realizar agendamento" name="Agendamento realizado com sucesso" time="0.067">
+<system-out><![CDATA[
+Dado que o serviço "Corte de cabelo" está cadastrado........................passed
+Dado que o horário de daqui a 2 dias às "10:00" está disponível para o serviço "Corte de cabelo"..passed
+Quando o cliente "Maria Silva" com contato "(31) 99999-0000" solicita o agendamento do serviço "Corte de cabelo" daqui a 2 dias às "10:00"..passed
+Então o sistema deve responder com o status 201.............................passed
+E o agendamento deve estar com o status "CONFIRMED".........................passed
+E o horário de daqui a 2 dias às "10:00" não deve estar disponível para o serviço "Corte de cabelo"..passed
+]]></system-out>
+</testcase>
+<testcase classname="Realizar agendamento" name="Impedir agendamento em horário ocupado considerando a duração do serviço" time="0.062">
+<system-out><![CDATA[
+Dado que o serviço "Corte de cabelo" está cadastrado........................passed
+Dado que existe um agendamento ativo do serviço "Corte e barba" daqui a 2 dias às "10:00"..passed
+Quando o cliente "João Souza" com contato "joao@email.com" solicita o agendamento do serviço "Corte de cabelo" daqui a 2 dias às "10:30"..passed
+Então o sistema deve responder com o status 409.............................passed
+E o código de erro deve ser "TIME_SLOT_UNAVAILABLE".........................passed
+E a mensagem de erro deve ser "O horário solicitado não está disponível"....passed
+E deve existir 1 agendamento ativo..........................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Realizar agendamento" name="Rejeitar agendamento para data passada" time="0.037">
+<system-out><![CDATA[
+Dado que o serviço "Corte de cabelo" está cadastrado........................passed
+Quando o cliente "Carlos Lima" com contato "carlos@email.com" solicita o agendamento do serviço "Corte de cabelo" há 1 dia às "10:00"..passed
+Então o sistema deve responder com o status 422.............................passed
+E o código de erro deve ser "PAST_DATE".....................................passed
+E nenhum agendamento deve ter sido registrado...............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Realizar agendamento" name="Rejeitar agendamento sem os dados obrigatórios do cliente - #1.1" time="0.044">
+<system-out><![CDATA[
+Dado que o serviço "Corte de cabelo" está cadastrado........................passed
+Quando o cliente "" com contato "(31) 98888-0000" solicita o agendamento do serviço "Corte de cabelo" daqui a 2 dias às "11:00"..passed
+Então o sistema deve responder com o status 400.............................passed
+E o código de erro deve ser "VALIDATION_ERROR"..............................passed
+E nenhum agendamento deve ter sido registrado...............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Realizar agendamento" name="Rejeitar agendamento sem os dados obrigatórios do cliente - #1.2" time="0.035">
+<system-out><![CDATA[
+Dado que o serviço "Corte de cabelo" está cadastrado........................passed
+Quando o cliente "Ana Pereira" com contato "" solicita o agendamento do serviço "Corte de cabelo" daqui a 2 dias às "11:00"..passed
+Então o sistema deve responder com o status 400.............................passed
+E o código de erro deve ser "VALIDATION_ERROR"..............................passed
+E nenhum agendamento deve ter sido registrado...............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Realizar agendamento" name="Rejeitar agendamento de serviço não cadastrado" time="0.032">
+<system-out><![CDATA[
+Dado que o serviço "Corte de cabelo" está cadastrado........................passed
+Quando o cliente "Paula Reis" com contato "paula@email.com" solicita o agendamento do serviço de código 9999 daqui a 2 dias às "10:00"..passed
+Então o sistema deve responder com o status 422.............................passed
+E o código de erro deve ser "SERVICE_NOT_FOUND".............................passed
+E nenhum agendamento deve ter sido registrado...............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Realizar agendamento" name="Rejeitar agendamento fora do horário de atendimento" time="0.04">
+<system-out><![CDATA[
+Dado que o serviço "Corte de cabelo" está cadastrado........................passed
+Quando o cliente "Rafael Dias" com contato "rafael@email.com" solicita o agendamento do serviço "Corte de cabelo" daqui a 2 dias às "17:45"..passed
+Então o sistema deve responder com o status 422.............................passed
+E o código de erro deve ser "OUTSIDE_BUSINESS_HOURS"........................passed
+E nenhum agendamento deve ter sido registrado...............................passed
+]]></system-out>
+</testcase>
+</testsuite>
