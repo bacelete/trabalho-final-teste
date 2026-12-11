@@ -1,0 +1,284 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24506 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] -------------------< br.com.agendafacil:agendafacil >-------------------
+[INFO] Building agendafacil 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.5.0/maven-clean-plugin-3.5.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.5.0/maven-clean-plugin-3.5.0.pom (5.7 kB at 6.0 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/44/maven-plugins-44.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-plugins/44/maven-plugins-44.pom (8.4 kB at 220 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.5.0/maven-clean-plugin-3.5.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-clean-plugin/3.5.0/maven-clean-plugin-3.5.0.jar (37 kB at 540 kB/s)
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ agendafacil ---
+[INFO] Deleting C:\Users\arthur.frwk\Desktop\trabalho-final-teste\target
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ agendafacil ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ agendafacil ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 24 source files with javac [debug parameters release 21] to target\classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ agendafacil ---
+[INFO] Copying 4 resources from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ agendafacil ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 5 source files with javac [debug parameters release 21] to target\test-classes
+[INFO] /C:/Users/arthur.frwk/Desktop/trabalho-final-teste/src/test/java/br/com/agendafacil/faultinjection/FaultInjectionTest.java: C:\Users\arthur.frwk\Desktop\trabalho-final-teste\src\test\java\br\com\agendafacil\faultinjection\FaultInjectionTest.java uses unchecked or unsafe operations.
+[INFO] /C:/Users/arthur.frwk/Desktop/trabalho-final-teste/src/test/java/br/com/agendafacil/faultinjection/FaultInjectionTest.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:3.6.1:test (default-test) @ agendafacil ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running Fault Injection - AgendaFácil
+11:22:11.017 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [br.com.agendafacil.faultinjection.FaultInjectionTest]: FaultInjectionTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+11:22:11.141 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration br.com.agendafacil.AgendaFacilApplication for test class br.com.agendafacil.faultinjection.FaultInjectionTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.0)
+
+2026-12-11T11:22:11.625-03:00  INFO 4604 --- [           main] b.c.a.faultinjection.FaultInjectionTest  : Starting FaultInjectionTest using Java 21.0.13 with PID 4604 (started by arthur.frwk in C:\Users\arthur.frwk\Desktop\trabalho-final-teste)
+2026-12-11T11:22:11.625-03:00  INFO 4604 --- [           main] b.c.a.faultinjection.FaultInjectionTest  : No active profile set, falling back to 1 default profile: "default"
+2026-12-11T11:22:12.617-03:00  INFO 4604 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-11T11:22:12.682-03:00  INFO 4604 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 51 ms. Found 2 JPA repository interfaces.
+2026-12-11T11:22:13.501-03:00  INFO 4604 --- [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 0 (http)
+2026-12-11T11:22:13.529-03:00  INFO 4604 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-11T11:22:13.530-03:00  INFO 4604 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-11T11:22:13.615-03:00  INFO 4604 --- [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1940 ms
+2026-12-11T11:22:14.008-03:00  INFO 4604 --- [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-11T11:22:14.136-03:00  INFO 4604 --- [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-11T11:22:14.732-03:00  INFO 4604 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-11T11:22:14.768-03:00  INFO 4604 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-11T11:22:14.999-03:00  INFO 4604 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:agendafacil-290cc634-8857-4d04-bbe6-bb4f05123ad1 user=SA
+2026-12-11T11:22:14.999-03:00  INFO 4604 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-11T11:22:15.072-03:00  INFO 4604 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:agendafacil-290cc634-8857-4d04-bbe6-bb4f05123ad1]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: AGENDAFACIL-290CC634-8857-4D04-BBE6-BB4F05123AD1/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-11T11:22:16.001-03:00  INFO 4604 --- [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-11T11:22:16.066-03:00  INFO 4604 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-11T11:22:16.177-03:00  INFO 4604 --- [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-12-11T11:22:18.999-03:00  INFO 4604 --- [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 62693 (http) with context path '/'
+2026-12-11T11:22:19.005-03:00  INFO 4604 --- [           main] b.c.a.faultinjection.FaultInjectionTest  : Started FaultInjectionTest in 7.726 seconds (process running for 9.333)
+2026-12-11T11:22:19.233-03:00  INFO 4604 --- [           main] b.c.agendafacil.config.DataInitializer   : Catálogo inicial de serviços cadastrado
+2026-12-11T11:22:19.241-03:00  WARN 4604 --- [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-11T11:22:19.241-03:00  WARN 4604 --- [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-11T11:22:19.621-03:00  INFO 4604 --- [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-11T11:22:19.621-03:00  INFO 4604 --- [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-11T11:22:19.626-03:00  INFO 4604 --- [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+2026-12-11T11:22:19.982-03:00 ERROR 4604 --- [o-auto-1-exec-2] b.c.a.web.GlobalExceptionHandler         : Falha de acesso a dados em POST /appointments: org.springframework.dao.DataAccessResourceFailureException: FAULT INJECTION: conexão com o banco perdida durante o INSERT
+[FI-01] resposta com falha injetada -> HTTP 503 em 129 ms | {"timestamp":"2026-12-11T11:22:19.9835239-03:00","status":503,"code":"DATABASE_UNAVAILABLE","message":"Serviço temporariamente indisponível. Nenhuma alteração foi realizada; tente novamente em instantes.","path":"/appointments","details":[]}
+[FI-01] retentativa após remover a falha -> HTTP 201 em 20 ms | {"id":1,"customerName":"Maria Silva","customerContact":"31999990000","serviceId":1,"serviceName":"Corte de cabelo","startTime":"2026-12-16T10:00:00","endTime":"2026-12-16T10:30:00","status":"CONFIRMED","createdAt":"2026-12-11T11:22:20.0844657","cancelledAt":null}
+2026-12-11T11:22:20.184-03:00 ERROR 4604 --- [o-auto-1-exec-7] b.c.a.web.GlobalExceptionHandler         : Falha de acesso a dados em POST /appointments: org.springframework.dao.QueryTimeoutException: FAULT INJECTION: timeout na consulta de conflitos
+[FI-02] agendamento com verificação de conflito indisponível -> HTTP 503 em 10 ms | {"timestamp":"2026-12-11T11:22:20.1841599-03:00","status":503,"code":"DATABASE_UNAVAILABLE","message":"Serviço temporariamente indisponível. Nenhuma alteração foi realizada; tente novamente em instantes.","path":"/appointments","details":[]}
+2026-12-11T11:22:20.204-03:00 ERROR 4604 --- [o-auto-1-exec-8] b.c.a.web.GlobalExceptionHandler         : Falha de acesso a dados em GET /appointments/availability: org.springframework.dao.QueryTimeoutException: FAULT INJECTION: timeout na consulta de conflitos
+[FI-02] consulta de disponibilidade com a mesma falha -> HTTP 503 em 14 ms | {"timestamp":"2026-12-11T11:22:20.2065426-03:00","status":503,"code":"DATABASE_UNAVAILABLE","message":"Serviço temporariamente indisponível. Nenhuma alteração foi realizada; tente novamente em instantes.","path":"/appointments/availability","details":[]}
+[FI-02] retentativa após remover a falha -> HTTP 201 em 11 ms | {"id":2,"customerName":"João Souza","customerContact":"joao@email.com","serviceId":1,"serviceName":"Corte de cabelo","startTime":"2026-12-16T10:00:00","endTime":"2026-12-16T10:30:00","status":"CONFIRMED","createdAt":"2026-12-11T11:22:20.2178195","cancelledAt":null}
+2026-12-11T11:22:20.271-03:00 ERROR 4604 --- [o-auto-1-exec-2] b.c.a.web.GlobalExceptionHandler         : Falha de acesso a dados em PATCH /appointments/3/cancel: org.springframework.dao.CannotAcquireLockException: FAULT INJECTION: lock timeout ao atualizar o status
+[FI-03] cancelamento com falha injetada -> HTTP 503 em 11 ms | {"timestamp":"2026-12-11T11:22:20.2713967-03:00","status":503,"code":"DATABASE_UNAVAILABLE","message":"Serviço temporariamente indisponível. Nenhuma alteração foi realizada; tente novamente em instantes.","path":"/appointments/3/cancel","details":[]}
+[FI-03] estado do agendamento após a falha -> HTTP 200 em 10 ms | {"id":3,"customerName":"Ana Pereira","customerContact":"ana@email.com","serviceId":1,"serviceName":"Corte de cabelo","startTime":"2026-12-16T10:00:00","endTime":"2026-12-16T10:30:00","status":"CONFIRMED","createdAt":"2026-12-11T11:22:20.257536","cancelledAt":null}
+[FI-03] novo agendamento no mesmo horário durante a falha -> HTTP 409 em 7 ms | {"timestamp":"2026-12-11T11:22:20.3075304-03:00","status":409,"code":"TIME_SLOT_UNAVAILABLE","message":"O horário solicitado não está disponível","path":"/appointments","details":[]}
+[FI-03] retentativa do cancelamento após remover a falha -> HTTP 200 em 15 ms | {"id":3,"customerName":"Ana Pereira","customerContact":"ana@email.com","serviceId":1,"serviceName":"Corte de cabelo","startTime":"2026-12-16T10:00:00","endTime":"2026-12-16T10:30:00","status":"CANCELLED","createdAt":"2026-12-11T11:22:20.257536","cancelledAt":"2026-12-11T11:22:20.3155295"}
+[FI-04] GET /services com atraso de 2000 ms -> HTTP 200 em 2015 ms | [{"id":2,"name":"Barba","description":"Barba completa com toalha quente","price":35.00,"durationMinutes":30},{"id":4,"name":"Coloração","description":"Coloração completa dos cabelos","price":120.00,"durationMinutes":90},{"id":1,"name":"Corte de cabelo","description":"Corte masculino ou feminino com lavagem","price":45.00,"durationMinutes":30},{"id":3,"name":"Corte e barba","description":"Combo de corte de cabelo e barba","price":70.00,"durationMinutes":60}]
+[FI-04] GET /appointments/availability em paralelo -> HTTP 200 em 20 ms | {"date":"2026-12-16","serviceId":1,"serviceName":"Corte de cabelo","durationMinutes":30,"availableSlots":20,"slots":[{"start":"2026-12-16T08:00:00","end":"2026-12-16T08:30:00","available":true},{"start":"2026-12-16T08:30:00","end":"2026-12-16T09:00:00","available":true},{"start":"2026-12-16T09:00:00","end":"2026-12-16T09:30:00","available":true},{"start":"2026-12-16T09:30:00","end":"2026-12-16T10:00:00","available":true},{"start":"2026-12-16T10:00:00","end":"2026-12-16T10:30:00","available":true},{"start":"2026-12-16T10:30:00","end":"2026-12-16T11:00:00","available":true},{"start":"2026-12-16T11:00:00","end":"2026-12-16T11:30:00","available":true},{"start":"2026-12-16T11:30:00","end":"2026-12-16T12:00:00","available":true},{"start":"2026-12-16T12:00:00","end":"2026-12-16T12:30:00","available":true},{"start":"2026-12-16T12:30:00","end":"2026-12-16T13:00:00","available":true},{"start":"2026-12-16T13:00:00","end":"2026-12-16T13:30:00","available":true},{"start":"2026-12-16T13:30:00","end":"2026-12-16T14:00:00","available":true},{"start":"2026-12-16T14:00:00","end":"2026-12-16T14:30:00","available":true},{"start":"2026-12-16T14:30:00","end":"2026-12-16T15:00:00","available":true},{"start":"2026-12-16T15:00:00","end":"2026-12-16T15:30:00","available":true},{"start":"2026-12-16T15:30:00","end":"2026-12-16T16:00:00","available":true},{"start":"2026-12-16T16:00:00","end":"2026-12-16T16:30:00","available":true},{"start":"2026-12-16T16:30:00","end":"2026-12-16T17:00:00","available":true},{"start":"2026-12-16T17:00:00","end":"2026-12-16T17:30:00","available":true},{"start":"2026-12-16T17:30:00","end":"2026-12-16T18:00:00","available":true}]}
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 11.61 s -- in Fault Injection - AgendaFácil
+[INFO] Running br.com.agendafacil.bdd.RunCucumberTest
+2026-12-11T11:22:22.686-03:00  INFO 4604 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [br.com.agendafacil.bdd.CucumberSpringConfiguration]: CucumberSpringConfiguration does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-11T11:22:22.693-03:00  INFO 4604 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration br.com.agendafacil.AgendaFacilApplication for test class br.com.agendafacil.bdd.CucumberSpringConfiguration
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.2.0)
+
+2026-12-11T11:22:22.718-03:00  INFO 4604 --- [           main] b.c.a.bdd.CucumberSpringConfiguration    : Starting CucumberSpringConfiguration using Java 21.0.13 with PID 4604 (started by arthur.frwk in C:\Users\arthur.frwk\Desktop\trabalho-final-teste)
+2026-12-11T11:22:22.718-03:00  INFO 4604 --- [           main] b.c.a.bdd.CucumberSpringConfiguration    : No active profile set, falling back to 1 default profile: "default"
+2026-12-11T11:22:22.947-03:00  INFO 4604 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-11T11:22:22.973-03:00  INFO 4604 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 24 ms. Found 2 JPA repository interfaces.
+2026-12-11T11:22:23.057-03:00  INFO 4604 --- [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 0 (http)
+2026-12-11T11:22:23.058-03:00  INFO 4604 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-11T11:22:23.059-03:00  INFO 4604 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-11T11:22:23.119-03:00  INFO 4604 --- [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 399 ms
+2026-12-11T11:22:23.165-03:00  INFO 4604 --- [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-11T11:22:23.199-03:00  INFO 4604 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-11T11:22:23.199-03:00  INFO 4604 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-11T11:22:23.202-03:00  INFO 4604 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:agendafacil-dabc9738-f4b5-46b1-b1d3-e56746f7b2fa user=SA
+2026-12-11T11:22:23.202-03:00  INFO 4604 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-11T11:22:23.202-03:00  INFO 4604 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:agendafacil-dabc9738-f4b5-46b1-b1d3-e56746f7b2fa]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.5.252
+	Default catalog/schema: AGENDAFACIL-DABC9738-F4B5-46B1-B1D3-E56746F7B2FA/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-11T11:22:23.271-03:00  INFO 4604 --- [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-11T11:22:23.277-03:00  INFO 4604 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-11T11:22:23.485-03:00  INFO 4604 --- [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 57021 (http) with context path '/'
+2026-12-11T11:22:23.487-03:00  INFO 4604 --- [           main] b.c.a.bdd.CucumberSpringConfiguration    : Started CucumberSpringConfiguration in 0.789 seconds (process running for 13.812)
+2026-12-11T11:22:23.494-03:00  INFO 4604 --- [           main] b.c.agendafacil.config.DataInitializer   : Catálogo inicial de serviços cadastrado
+2026-12-11T11:22:23.495-03:00  WARN 4604 --- [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-11T11:22:23.497-03:00  WARN 4604 --- [           main] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+
+@RF04 @sucesso @regra-de-negocio @RN06
+Cenário: Cancelar agendamento ativo libera o horário                                                    # classpath:features/cancelar_agendamento.feature:9
+2026-12-11T11:22:23.627-03:00  INFO 4604 --- [o-auto-2-exec-1] o.a.c.c.C.[Tomcat-1].[localhost].[/]     : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-11T11:22:23.628-03:00  INFO 4604 --- [o-auto-2-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-11T11:22:23.629-03:00  INFO 4604 --- [o-auto-2-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+  ✔ Dado que existe um agendamento ativo do serviço "Corte de cabelo" daqui a 3 dias às "14:00"         # br.com.agendafacil.bdd.AgendamentoSteps.queExisteUmAgendamentoAtivo(java.lang.String,int,java.lang.String)
+  ✔ E o horário de daqui a 3 dias às "14:00" não deve estar disponível para o serviço "Corte de cabelo" # br.com.agendafacil.bdd.AgendamentoSteps.oHorarioNaoDeveEstarDisponivel(int,java.lang.String,java.lang.String)
+  ✔ Quando o cliente solicita o cancelamento desse agendamento                                          # br.com.agendafacil.bdd.AgendamentoSteps.oClienteSolicitaOCancelamento()
+  ✔ Então o sistema deve responder com o status 200                                                     # br.com.agendafacil.bdd.AgendamentoSteps.oSistemaDeveResponderComOStatus(int)
+  ✔ E o agendamento deve estar com o status "CANCELLED"                                                 # br.com.agendafacil.bdd.AgendamentoSteps.oAgendamentoDeveEstarComOStatus(java.lang.String)
+  ✔ E o horário de daqui a 3 dias às "14:00" deve estar disponível para o serviço "Corte de cabelo"     # br.com.agendafacil.bdd.AgendamentoSteps.oHorarioDeveEstarDisponivel(int,java.lang.String,java.lang.String)
+  ✔ E um novo cliente consegue agendar o serviço "Corte de cabelo" daqui a 3 dias às "14:00"            # br.com.agendafacil.bdd.AgendamentoSteps.umNovoClienteConsegueAgendar(java.lang.String,int,java.lang.String)
+2026-12-11T11:22:23.759-03:00  INFO 4604 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [br.com.agendafacil.bdd.CucumberSpringConfiguration]: CucumberSpringConfiguration does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-11T11:22:23.761-03:00  INFO 4604 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration br.com.agendafacil.AgendaFacilApplication for test class br.com.agendafacil.bdd.CucumberSpringConfiguration
+
+@RF04 @falha @RN05
+Cenário: Impedir o cancelamento de um agendamento já cancelado                            # classpath:features/cancelar_agendamento.feature:19
+  ✔ Dado que existe um agendamento cancelado do serviço "Barba" daqui a 3 dias às "09:00" # br.com.agendafacil.bdd.AgendamentoSteps.queExisteUmAgendamentoCancelado(java.lang.String,int,java.lang.String)
+  ✔ Quando o cliente solicita o cancelamento desse agendamento                            # br.com.agendafacil.bdd.AgendamentoSteps.oClienteSolicitaOCancelamento()
+  ✔ Então o sistema deve responder com o status 409                                       # br.com.agendafacil.bdd.AgendamentoSteps.oSistemaDeveResponderComOStatus(int)
+  ✔ E o código de erro deve ser "APPOINTMENT_ALREADY_CANCELLED"                           # br.com.agendafacil.bdd.AgendamentoSteps.oCodigoDeErroDeveSer(java.lang.String)
+2026-12-11T11:22:23.836-03:00  INFO 4604 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [br.com.agendafacil.bdd.CucumberSpringConfiguration]: CucumberSpringConfiguration does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-11T11:22:23.836-03:00  INFO 4604 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration br.com.agendafacil.AgendaFacilApplication for test class br.com.agendafacil.bdd.CucumberSpringConfiguration
+
+@RF04 @falha @RN05
+Cenário: Impedir o cancelamento de um agendamento inexistente              # classpath:features/cancelar_agendamento.feature:26
+  ✔ Quando o cliente solicita o cancelamento do agendamento de código 9999 # br.com.agendafacil.bdd.AgendamentoSteps.oClienteSolicitaOCancelamentoDoCodigo(java.lang.Long)
+  ✔ Então o sistema deve responder com o status 404                        # br.com.agendafacil.bdd.AgendamentoSteps.oSistemaDeveResponderComOStatus(int)
+  ✔ E o código de erro deve ser "NOT_FOUND"                                # br.com.agendafacil.bdd.AgendamentoSteps.oCodigoDeErroDeveSer(java.lang.String)
+2026-12-11T11:22:23.895-03:00  INFO 4604 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [br.com.agendafacil.bdd.CucumberSpringConfiguration]: CucumberSpringConfiguration does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-11T11:22:23.897-03:00  INFO 4604 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration br.com.agendafacil.AgendaFacilApplication for test class br.com.agendafacil.bdd.CucumberSpringConfiguration
+
+@RF01
+Cenário: Listar o catálogo de serviços com nome, descrição, preço e duração # classpath:features/consultar_servicos.feature:8
+  ✔ Quando o cliente consulta os serviços disponíveis                       # br.com.agendafacil.bdd.AgendamentoSteps.oClienteConsultaOsServicos()
+  ✔ Então o sistema deve responder com o status 200                         # br.com.agendafacil.bdd.AgendamentoSteps.oSistemaDeveResponderComOStatus(int)
+  ✔ E a lista deve conter os serviços:                                      # br.com.agendafacil.bdd.AgendamentoSteps.aListaDeveConterOsServicos(io.cucumber.datatable.DataTable)
+      | nome            | preço  | duração (min) |
+      | Barba           | 35.00  | 30            |
+      | Coloração       | 120.00 | 90            |
+      | Corte de cabelo | 45.00  | 30            |
+      | Corte e barba   | 70.00  | 60            |
+2026-12-11T11:22:23.969-03:00  INFO 4604 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [br.com.agendafacil.bdd.CucumberSpringConfiguration]: CucumberSpringConfiguration does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-11T11:22:23.970-03:00  INFO 4604 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration br.com.agendafacil.AgendaFacilApplication for test class br.com.agendafacil.bdd.CucumberSpringConfiguration
+
+@RF02 @RF05 @sucesso
+Cenário: Agendamento realizado com sucesso                                                                                                     # classpath:features/realizar_agendamento.feature:12
+  ✔ Dado que o serviço "Corte de cabelo" está cadastrado                                                                                       # br.com.agendafacil.bdd.AgendamentoSteps.queOServicoEstaCadastrado(java.lang.String)
+  ✔ Dado que o horário de daqui a 2 dias às "10:00" está disponível para o serviço "Corte de cabelo"                                           # br.com.agendafacil.bdd.AgendamentoSteps.queOHorarioEstaDisponivel(int,java.lang.String,java.lang.String)
+  ✔ Quando o cliente "Maria Silva" com contato "(31) 99999-0000" solicita o agendamento do serviço "Corte de cabelo" daqui a 2 dias às "10:00" # br.com.agendafacil.bdd.AgendamentoSteps.oClienteSolicitaAgendamentoFuturo(java.lang.String,java.lang.String,java.lang.String,int,java.lang.String)
+  ✔ Então o sistema deve responder com o status 201                                                                                            # br.com.agendafacil.bdd.AgendamentoSteps.oSistemaDeveResponderComOStatus(int)
+  ✔ E o agendamento deve estar com o status "CONFIRMED"                                                                                        # br.com.agendafacil.bdd.AgendamentoSteps.oAgendamentoDeveEstarComOStatus(java.lang.String)
+  ✔ E o horário de daqui a 2 dias às "10:00" não deve estar disponível para o serviço "Corte de cabelo"                                        # br.com.agendafacil.bdd.AgendamentoSteps.oHorarioNaoDeveEstarDisponivel(int,java.lang.String,java.lang.String)
+2026-12-11T11:22:24.050-03:00  INFO 4604 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [br.com.agendafacil.bdd.CucumberSpringConfiguration]: CucumberSpringConfiguration does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-11T11:22:24.052-03:00  INFO 4604 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration br.com.agendafacil.AgendaFacilApplication for test class br.com.agendafacil.bdd.CucumberSpringConfiguration
+
+@RF02 @RF05 @regra-de-negocio @RN04
+Cenário: Impedir agendamento em horário ocupado considerando a duração do serviço                                                            # classpath:features/realizar_agendamento.feature:20
+  ✔ Dado que o serviço "Corte de cabelo" está cadastrado                                                                                     # br.com.agendafacil.bdd.AgendamentoSteps.queOServicoEstaCadastrado(java.lang.String)
+  ✔ Dado que existe um agendamento ativo do serviço "Corte e barba" daqui a 2 dias às "10:00"                                                # br.com.agendafacil.bdd.AgendamentoSteps.queExisteUmAgendamentoAtivo(java.lang.String,int,java.lang.String)
+  ✔ Quando o cliente "João Souza" com contato "joao@email.com" solicita o agendamento do serviço "Corte de cabelo" daqui a 2 dias às "10:30" # br.com.agendafacil.bdd.AgendamentoSteps.oClienteSolicitaAgendamentoFuturo(java.lang.String,java.lang.String,java.lang.String,int,java.lang.String)
+  ✔ Então o sistema deve responder com o status 409                                                                                          # br.com.agendafacil.bdd.AgendamentoSteps.oSistemaDeveResponderComOStatus(int)
+  ✔ E o código de erro deve ser "TIME_SLOT_UNAVAILABLE"                                                                                      # br.com.agendafacil.bdd.AgendamentoSteps.oCodigoDeErroDeveSer(java.lang.String)
+  ✔ E a mensagem de erro deve ser "O horário solicitado não está disponível"                                                                 # br.com.agendafacil.bdd.AgendamentoSteps.aMensagemDeErroDeveSer(java.lang.String)
+  ✔ E deve existir 1 agendamento ativo                                                                                                       # br.com.agendafacil.bdd.AgendamentoSteps.devemExistirAgendamentosAtivos(int)
+2026-12-11T11:22:24.122-03:00  INFO 4604 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [br.com.agendafacil.bdd.CucumberSpringConfiguration]: CucumberSpringConfiguration does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-11T11:22:24.122-03:00  INFO 4604 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration br.com.agendafacil.AgendaFacilApplication for test class br.com.agendafacil.bdd.CucumberSpringConfiguration
+
+@RF02 @RF05 @falha @RN03
+Cenário: Rejeitar agendamento para data passada                                                                                           # classpath:features/realizar_agendamento.feature:29
+  ✔ Dado que o serviço "Corte de cabelo" está cadastrado                                                                                  # br.com.agendafacil.bdd.AgendamentoSteps.queOServicoEstaCadastrado(java.lang.String)
+  ✔ Quando o cliente "Carlos Lima" com contato "carlos@email.com" solicita o agendamento do serviço "Corte de cabelo" há 1 dia às "10:00" # br.com.agendafacil.bdd.AgendamentoSteps.oClienteSolicitaAgendamentoPassado(java.lang.String,java.lang.String,java.lang.String,int,java.lang.String)
+  ✔ Então o sistema deve responder com o status 422                                                                                       # br.com.agendafacil.bdd.AgendamentoSteps.oSistemaDeveResponderComOStatus(int)
+  ✔ E o código de erro deve ser "PAST_DATE"                                                                                               # br.com.agendafacil.bdd.AgendamentoSteps.oCodigoDeErroDeveSer(java.lang.String)
+  ✔ E nenhum agendamento deve ter sido registrado                                                                                         # br.com.agendafacil.bdd.AgendamentoSteps.nenhumAgendamentoDeveTerSidoRegistrado()
+2026-12-11T11:22:24.166-03:00  INFO 4604 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [br.com.agendafacil.bdd.CucumberSpringConfiguration]: CucumberSpringConfiguration does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-11T11:22:24.166-03:00  INFO 4604 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration br.com.agendafacil.AgendaFacilApplication for test class br.com.agendafacil.bdd.CucumberSpringConfiguration
+
+@RF02 @RF05 @falha @RN01
+Esquema do Cenário: Rejeitar agendamento sem os dados obrigatórios do cliente                                                       # classpath:features/realizar_agendamento.feature:44
+  ✔ Dado que o serviço "Corte de cabelo" está cadastrado                                                                            # br.com.agendafacil.bdd.AgendamentoSteps.queOServicoEstaCadastrado(java.lang.String)
+  ✔ Quando o cliente "" com contato "(31) 98888-0000" solicita o agendamento do serviço "Corte de cabelo" daqui a 2 dias às "11:00" # br.com.agendafacil.bdd.AgendamentoSteps.oClienteSolicitaAgendamentoFuturo(java.lang.String,java.lang.String,java.lang.String,int,java.lang.String)
+  ✔ Então o sistema deve responder com o status 400                                                                                 # br.com.agendafacil.bdd.AgendamentoSteps.oSistemaDeveResponderComOStatus(int)
+  ✔ E o código de erro deve ser "VALIDATION_ERROR"                                                                                  # br.com.agendafacil.bdd.AgendamentoSteps.oCodigoDeErroDeveSer(java.lang.String)
+  ✔ E nenhum agendamento deve ter sido registrado                                                                                   # br.com.agendafacil.bdd.AgendamentoSteps.nenhumAgendamentoDeveTerSidoRegistrado()
+2026-12-11T11:22:24.217-03:00  INFO 4604 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [br.com.agendafacil.bdd.CucumberSpringConfiguration]: CucumberSpringConfiguration does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-11T11:22:24.218-03:00  INFO 4604 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration br.com.agendafacil.AgendaFacilApplication for test class br.com.agendafacil.bdd.CucumberSpringConfiguration
+
+@RF02 @RF05 @falha @RN01
+Esquema do Cenário: Rejeitar agendamento sem os dados obrigatórios do cliente                                                   # classpath:features/realizar_agendamento.feature:45
+  ✔ Dado que o serviço "Corte de cabelo" está cadastrado                                                                        # br.com.agendafacil.bdd.AgendamentoSteps.queOServicoEstaCadastrado(java.lang.String)
+  ✔ Quando o cliente "Ana Pereira" com contato "" solicita o agendamento do serviço "Corte de cabelo" daqui a 2 dias às "11:00" # br.com.agendafacil.bdd.AgendamentoSteps.oClienteSolicitaAgendamentoFuturo(java.lang.String,java.lang.String,java.lang.String,int,java.lang.String)
+  ✔ Então o sistema deve responder com o status 400                                                                             # br.com.agendafacil.bdd.AgendamentoSteps.oSistemaDeveResponderComOStatus(int)
+  ✔ E o código de erro deve ser "VALIDATION_ERROR"                                                                              # br.com.agendafacil.bdd.AgendamentoSteps.oCodigoDeErroDeveSer(java.lang.String)
+  ✔ E nenhum agendamento deve ter sido registrado                                                                               # br.com.agendafacil.bdd.AgendamentoSteps.nenhumAgendamentoDeveTerSidoRegistrado()
+2026-12-11T11:22:24.259-03:00  INFO 4604 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [br.com.agendafacil.bdd.CucumberSpringConfiguration]: CucumberSpringConfiguration does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-11T11:22:24.260-03:00  INFO 4604 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration br.com.agendafacil.AgendaFacilApplication for test class br.com.agendafacil.bdd.CucumberSpringConfiguration
+
+@RF02 @RF05 @falha @RN02
+Cenário: Rejeitar agendamento de serviço não cadastrado                                                                                    # classpath:features/realizar_agendamento.feature:48
+  ✔ Dado que o serviço "Corte de cabelo" está cadastrado                                                                                   # br.com.agendafacil.bdd.AgendamentoSteps.queOServicoEstaCadastrado(java.lang.String)
+  ✔ Quando o cliente "Paula Reis" com contato "paula@email.com" solicita o agendamento do serviço de código 9999 daqui a 2 dias às "10:00" # br.com.agendafacil.bdd.AgendamentoSteps.oClienteSolicitaAgendamentoServicoInexistente(java.lang.String,java.lang.String,java.lang.Long,int,java.lang.String)
+  ✔ Então o sistema deve responder com o status 422                                                                                        # br.com.agendafacil.bdd.AgendamentoSteps.oSistemaDeveResponderComOStatus(int)
+  ✔ E o código de erro deve ser "SERVICE_NOT_FOUND"                                                                                        # br.com.agendafacil.bdd.AgendamentoSteps.oCodigoDeErroDeveSer(java.lang.String)
+  ✔ E nenhum agendamento deve ter sido registrado                                                                                          # br.com.agendafacil.bdd.AgendamentoSteps.nenhumAgendamentoDeveTerSidoRegistrado()
+2026-12-11T11:22:24.297-03:00  INFO 4604 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [br.com.agendafacil.bdd.CucumberSpringConfiguration]: CucumberSpringConfiguration does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-11T11:22:24.299-03:00  INFO 4604 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration br.com.agendafacil.AgendaFacilApplication for test class br.com.agendafacil.bdd.CucumberSpringConfiguration
+
+@RF02 @RF05 @falha @regra-da-equipe
+Cenário: Rejeitar agendamento fora do horário de atendimento                                                                                    # classpath:features/realizar_agendamento.feature:55
+  ✔ Dado que o serviço "Corte de cabelo" está cadastrado                                                                                        # br.com.agendafacil.bdd.AgendamentoSteps.queOServicoEstaCadastrado(java.lang.String)
+  ✔ Quando o cliente "Rafael Dias" com contato "rafael@email.com" solicita o agendamento do serviço "Corte de cabelo" daqui a 2 dias às "17:45" # br.com.agendafacil.bdd.AgendamentoSteps.oClienteSolicitaAgendamentoFuturo(java.lang.String,java.lang.String,java.lang.String,int,java.lang.String)
+  ✔ Então o sistema deve responder com o status 422                                                                                             # br.com.agendafacil.bdd.AgendamentoSteps.oSistemaDeveResponderComOStatus(int)
+  ✔ E o código de erro deve ser "OUTSIDE_BUSINESS_HOURS"                                                                                        # br.com.agendafacil.bdd.AgendamentoSteps.oCodigoDeErroDeveSer(java.lang.String)
+  ✔ E nenhum agendamento deve ter sido registrado                                                                                               # br.com.agendafacil.bdd.AgendamentoSteps.nenhumAgendamentoDeveTerSidoRegistrado()
+
+11 scenarios (11 passed)
+66 steps (66 passed)
+0m 1.746s (0m 0.536s executing your code)
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.966 s -- in br.com.agendafacil.bdd.RunCucumberTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  22.485 s
+[INFO] Finished at: 2026-12-11T11:22:25-03:00
+[INFO] ------------------------------------------------------------------------
