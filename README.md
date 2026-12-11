@@ -1,5 +1,13 @@
 # AgendaFácil — Trabalho Final de Teste de Software
 
+## Integrantes
+
+| Nome | Matrícula |
+|---|---|
+| Arthur Henrique Teixeira | 859123 |
+| Kaio de Souza Mayer | 854707 |
+| Mateus Rodrigues Costa | 1506296 |
+
 API REST para agendamento de serviços (barbearia/salão), desenvolvida para aplicar três técnicas de teste:
 
 1. **BDD** — cenários em Gherkin (português) automatizados com Cucumber.
